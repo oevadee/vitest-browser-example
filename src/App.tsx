@@ -1,22 +1,16 @@
 import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
-import "./App.css";
+import { ThemeProbe } from "./components/ThemeProbe";
+import { ResponsiveBox } from "./components/ResponsiveBox";
+import { BookingDate } from "./components/BookingDate";
+import { FileUpload } from "./components/FileUpload";
+import { FocusForm } from "./components/FocusForm";
 
 function App() {
   const [count, setCount] = useState(0);
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
+      <h1>Test App</h1>
       <div className="card">
         <button
           data-testid="button"
@@ -25,13 +19,28 @@ function App() {
           count is {count}
         </button>
         <input type="text" data-testid="customInput" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
       </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <h1>Browser Mode demos</h1>
+      <section>
+        <h2>Theme</h2>
+        <ThemeProbe />
+      </section>
+      <section>
+        <h2>Responsive</h2>
+        <ResponsiveBox />
+      </section>
+      <section>
+        <h2>Date</h2>
+        <BookingDate />
+      </section>
+      <section>
+        <h2>Upload</h2>
+        <FileUpload />
+      </section>
+      <section>
+        <h2>Focus</h2>
+        <FocusForm />
+      </section>
     </>
   );
 }
